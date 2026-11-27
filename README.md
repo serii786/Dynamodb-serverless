@@ -1,6 +1,6 @@
 # ⚡ AWS DynamoDB - Serverless NoSQL Project
 
-![DynamoDB](banner.png)
+![DynamoDB](dynamo.db)
 
 > Millisecond Speed. Infinite Scale. Zero Server Management.
 
